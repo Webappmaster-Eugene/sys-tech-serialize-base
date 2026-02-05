@@ -1,0 +1,21 @@
+{
+  "name": "integer-set-serialization",
+  "version": "1.0.0",
+  "description": "Efficient serialization/deserialization for sets of integers (1-300)",
+  "main": "dist/serialize.js",
+  "types": "dist/serialize.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx test.ts",
+    "test:run": "npm run build && node dist/test.js"
+  },
+  "keywords": ["serialization", "compression", "integer-set"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
